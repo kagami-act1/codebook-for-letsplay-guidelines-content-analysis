@@ -88,7 +88,7 @@ python skills/guideline-judgement-operate/scripts/append_to_master.py --master �
 
 このリポジトリを引用する場合は，次の形式をお使いください。
 
-> 近藤史・新城慶祐（2027）「配信ガイドライン内容分析のコードブック」（v1.0.0）, GitHub.
+> 近藤史・新城慶祐（2026）「配信ガイドライン内容分析のコードブック」（v1.0.0）, GitHub.
 > https://github.com/kagami-act1/codebook-for-letsplay-guidelines-content-analysis
 
 ## ライセンス
