@@ -8,9 +8,13 @@ Codebook for a Content Analysis of Streaming Guidelines for Let's Play
 
 ## 関連する論文
 
-近藤史・新城慶祐（2027）「ゲーム実況における「配信ガイドライン」の規定内容と様式のばらつき―大規模言語モデルを用いた1,883件の内容分析―」日本デジタルゲーム学会第17回年次大会予稿集，【要確認：掲載後にページ番号を記入】
+近藤史・新城慶祐（2027）「ゲーム実況「配信ガイドライン」の標準化に向けて―大規模言語モデルを用いた1,861件の内容分析―」，日本デジタルゲーム学会 第17回年次大会 予稿集（掲載予定）.
 
-論文の2.1〜2.5節が，このリポジトリの内容に対応しています。
+Kondo, F., Araki, K. (2027) Toward the Standardization of Streaming Guidelines for Let's Play: A Content Analysis of 1,861 Guidelines Using Large Language Models, Proceedings of the 17th Annual Conference of DiGRA JAPAN (forthcoming).
+
+論文は，このリポジトリの版 `e508c39`（2026年12月1日時点）を引用しています。この版にはタグ `digra2027-submission` を付けています。論文の2.1～2.5節が，このリポジトリの内容に対応します。
+
+https://github.com/kagami-act1/codebook-for-letsplay-guidelines-content-analysis/tree/digra2027-submission
 
 ## 構成
 
