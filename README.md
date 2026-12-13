@@ -89,7 +89,10 @@ python skills/guideline-judgement-operate/scripts/append_to_master.py --master �
 
 ## ライセンス
 
-【要確認】文書（`SKILL.md`）は CC BY 4.0，スクリプト（`scripts/`）は MIT License とする案。決まったら LICENSE ファイルを置き，ここを確定する。
+文書（`README.md` と `skills/` 内の `SKILL.md` などの説明文書）はCC BY 4.0，スクリプト（`skills/*/scripts/` 内のファイル）はMIT Licenseで提供します。このライセンスは，タグ `digra2027-submission`（`e508c39`）を含む過去の版にも適用します。
+
+- CC BY 4.0：`LICENSE-CC-BY-4.0`
+- MIT License：`LICENSE`
 
 ## 連絡先
 
